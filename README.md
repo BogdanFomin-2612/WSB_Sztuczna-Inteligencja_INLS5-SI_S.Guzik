@@ -39,9 +39,7 @@ Przedmiot zaliczamy projektem oddanym w Moodle i zaprezentowanym na ostatnich za
 ## Repository Structure
 
 ```text
-├── labs/               # Weekly laboratory assignments and practical tasks
-│   ├── lab_01/
-│   └── ...
+├── coolab
 ├── final_project/      # Final course project implementation
 ├── assets/             # Datasets, images, or evaluation plots
 └── requirements.txt    # Python dependencies
