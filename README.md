@@ -34,12 +34,3 @@ Przedmiot zaliczamy projektem oddanym w Moodle i zaprezentowanym na ostatnich za
 1. Utwórzcie zespół i wybierzcie temat (może być własny — do akceptacji prowadzącego).
 2. Załóżcie repozytorium, dodajcie prowadzącego, wrzućcie `README.md` z tematem i składem zespołu.
 3. Wklejcie w Moodle link do repozytorium i jednozdaniowy opis problemu.
-
-
-## Repository Structure
-
-```text
-├── coolab
-├── final_project/      # Final course project implementation
-├── assets/             # Datasets, images, or evaluation plots
-└── requirements.txt    # Python dependencies
